@@ -1,0 +1,2 @@
+# Personal Review 20/02/23
+We finished writing the first version of the documentation, I did 3 sections of it, section 2, 4 and 9, but obviously also helped my teammates if they commented some issue regarding their parts of the documentation. I also merged and commented on some pull requests. Regarding the sections I wrote, some aspects were quite redundant between some of them, so I tried to omit repetitions as much as I could, which made section 9 quite short by this point, but it will be the one increasing the most in the following versions.
