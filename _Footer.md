@@ -1,4 +1,4 @@
-Developed by:
+Maintained by:
 
 * Andres Cadenas Blanco [UO282276@uniovi.es](mailto:UO282276@uniovi.es)
 * Jorge Joaquín Gancedo Fernández [UO282161@uniovi.es](mailto:UO282161@uniovi.es)
