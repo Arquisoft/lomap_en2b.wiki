@@ -15,4 +15,4 @@ The following issues are open:
 We have started the development of the webapp. It is also imortant to note that the colors has been selected.
 
 # Decisions taken
-Selection of roles when programming and first basic components
+Selection of roles when programming and first basic components. Made finally the first release of the delivery.
