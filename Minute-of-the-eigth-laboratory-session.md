@@ -2,13 +2,10 @@
 21/03/2023
 
 # Participant List
-Andrés Cadenas Blanco.
-
-Pedro Limeres Granado.
-
-Jorge Joaquín Gancedo Fernández.
-
-Diego Villanueva Berros.
+ * Andrés Cadenas Blanco.
+ * Pedro Limeres Granado.
+ * Jorge Joaquín Gancedo Fernández.
+ * Diego Villanueva Berros.
 
 # Open issues
 We opened several issues as we used this meeting to discuss and plan our next deliverable.
